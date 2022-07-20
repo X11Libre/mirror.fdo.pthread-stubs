@@ -2,7 +2,7 @@ AC_INIT([libpthread-stubs],
         0.4,
         [xcb@lists.freedesktop.org])
 AC_CONFIG_SRCDIR([pthread-stubs.pc.in])
-AM_INIT_AUTOMAKE([foreign dist-bzip2])
+AM_INIT_AUTOMAKE([foreign dist-xz])
 
 dnl Check if the following functions have stubs.
 dnl See the README for specifics about the list.
