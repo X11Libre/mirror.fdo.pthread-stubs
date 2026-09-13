@@ -6,24 +6,21 @@ AM_INIT_AUTOMAKE([foreign dist-xz])
 
 dnl Check if the following functions have stubs.
 dnl See the README for specifics about the list.
-funclist="\
-pthread_condattr_destroy \
-pthread_condattr_init \
-pthread_cond_broadcast \
-pthread_cond_destroy \
-pthread_cond_init \
-pthread_cond_signal \
-pthread_cond_timedwait \
-pthread_cond_wait \
-pthread_equal \
-pthread_exit \
-pthread_mutex_destroy \
-pthread_mutex_init \
-pthread_mutex_lock \
-pthread_mutex_unlock \
-pthread_self"
-
-AC_CHECK_FUNCS($funclist, [], [HAVE_STUBS=no])
+AC_CHECK_FUNCS([pthread_condattr_destroy
+pthread_condattr_init
+pthread_cond_broadcast
+pthread_cond_destroy
+pthread_cond_init
+pthread_cond_signal
+pthread_cond_timedwait
+pthread_cond_wait
+pthread_equal
+pthread_exit
+pthread_mutex_destroy
+pthread_mutex_init
+pthread_mutex_lock
+pthread_mutex_unlock
+pthread_self], [], [HAVE_STUBS=no])
 
 
 if test "x$HAVE_STUBS" != xno; then
