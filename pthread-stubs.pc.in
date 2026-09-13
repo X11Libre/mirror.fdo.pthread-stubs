@@ -3,3 +3,5 @@ Description: Meta package for pthread symbols - defaults to heavyweight ones if 
 Version: @PACKAGE_VERSION@
 Cflags: @PKG_CONFIG_CFLAGS@
 Libs: @PKG_CONFIG_LIBS@
+License: X11
+URL: https://gitlab.freedesktop.org/xorg/lib/pthread-stubs
