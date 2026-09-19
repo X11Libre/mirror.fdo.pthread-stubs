@@ -115,19 +115,19 @@ meson:
       - CC: ["gcc", "clang"]
 
 
-# meson from tarball:
-#   stage: test
-#   extends:
-#     - .fdo.distribution-image@arch
-#   script:
-#     - mkdir -p _tarball_build
-#     - tar xf libpthread-stubs-*.tar.gz -C _tarball_build
-#     - cd _tarball_build/libpthread-stubs-*
-#     - meson setup _builddir
-#     - meson compile -C _builddir
-#     - meson test -C _builddir
-#   needs:
-#     - autotools
+meson from tarball:
+  stage: test
+  extends:
+    - .fdo.distribution-image@arch
+  script:
+    - mkdir -p _tarball_build
+    - tar xf libpthread-stubs-*.tar.gz -C _tarball_build
+    - cd _tarball_build/libpthread-stubs-*
+    - meson setup _builddir
+    - meson compile -C _builddir
+    - meson test -C _builddir
+  needs:
+    - autotools
 
 compare meson and autotools:
   extends:
